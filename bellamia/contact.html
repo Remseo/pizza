@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Bellamìa · Pizzeria Luc-sur-Mer</title>
+  <meta name="description" content="Contacter Bellamìa à Luc-sur-Mer. Téléphone, email, adresse et horaires.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Kalam:wght@300;400;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="frame">
+
+  <!-- ======= NAV ======= -->
+  <header class="nav-bar">
+    <a class="nav-left" href="index.html">
+      <div class="logo-mark">
+        <svg class="pizza-svg" width="28" height="28" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="0.8" stroke-dasharray="2 3" opacity="0.6"/><line x1="50" y1="50" x2="92" y2="50" stroke="currentColor" stroke-width="0.8" opacity="0.5"/><line x1="50" y1="50" x2="79.7" y2="79.7" stroke="currentColor" stroke-width="0.8" opacity="0.5"/><line x1="50" y1="50" x2="50" y2="92" stroke="currentColor" stroke-width="0.8" opacity="0.5"/><line x1="50" y1="50" x2="20.3" y2="79.7" stroke="currentColor" stroke-width="0.8" opacity="0.5"/><circle cx="30" cy="35" r="3" fill="currentColor" opacity="0.85"/><circle cx="65" cy="30" r="2.5" fill="currentColor" opacity="0.85"/><circle cx="40" cy="65" r="3.2" fill="currentColor" opacity="0.85"/><circle cx="70" cy="60" r="2.8" fill="currentColor" opacity="0.85"/><circle cx="55" cy="45" r="2.2" fill="currentColor" opacity="0.85"/><circle cx="35" cy="55" r="2" fill="currentColor" opacity="0.85"/></svg>
+      </div>
+      <span class="logo-word">Bellamìa</span>
+    </a>
+    <nav class="nav-center nav">
+      <a href="index.html">Accueil</a>
+      <a href="carte.html">La carte</a>
+      <a href="histoire.html">Histoire</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="toggle">
+        <span class="on">Sur place</span>
+        <span>À emporter</span>
+      </div>
+      <a class="btn btn-primary" href="tel:06 72 69 72 81">☎ 06 72 69 72 81</a>
+      <button class="burger" aria-label="menu" onclick="document.body.classList.toggle('menu-open')"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ======= TITRE ======= -->
+  <section class="hero-simple">
+    <span class="label accent-text">— Contact</span>
+    <h1 class="headline h1 tight" style="margin-top: 12px;">On vous écoute.</h1>
+  </section>
+
+  <!-- ======= TÉLÉPHONE + EMAIL ======= -->
+  <section class="section" style="padding-top: 0;">
+    <div class="grid-2">
+
+      <!-- Col gauche : téléphone -->
+      <div>
+        <h4 class="headline h4" style="margin-bottom: 20px;">Par téléphone</h4>
+        <div class="contact-phone-box">
+          <span class="label" style="color: var(--paper);">☎ Appelez-nous</span>
+          <div class="big-phone">06 72 69 72 81</div>
+          <a class="btn" style="margin-top: 20px; background: var(--paper); color: var(--accent); border-color: var(--paper);" href="tel:06 72 69 72 81">☎ Appeler maintenant</a>
+        </div>
+      </div>
+
+      <!-- Col droite : email -->
+      <div>
+        <h4 class="headline h4" style="margin-bottom: 20px;">Par email</h4>
+        <div class="contact-email-box">
+          <span class="label">✉ Écrivez-nous</span>
+          <div class="big-email">contact@bellamia.fr</div>
+          <a class="btn btn-primary" style="margin-top: 20px;" href="mailto:contact@bellamia.fr">✉ Envoyer un email</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Nous trouver (pleine largeur sous les 2 boîtes) -->
+    <div style="margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px;">
+      <div>
+        <h4 class="headline h4" style="margin-bottom: 16px;">Nous trouver</h4>
+        <div style="font-size: 17px; line-height: 1.7;">
+          <div>2 Rue du Dr Charcot, 14530 Luc-sur-Mer</div>
+        </div>
+      </div>
+      <div>
+        <h4 class="headline h4" style="margin-bottom: 16px;">Horaires</h4>
+        <div class="hours">
+          <div class="row-line"><span>LUNDI</span><span>Fermé</span></div>
+          <div class="row-line"><span>MARDI</span><span>11h30–14h · 18h–22h</span></div>
+          <div class="row-line"><span>MERCREDI</span><span>11h30–14h · 18h–22h</span></div>
+          <div class="row-line"><span>JEUDI</span><span>11h30–14h · 18h–22h</span></div>
+          <div class="row-line"><span>VENDREDI</span><span>11h30–14h · 18h–22h30</span></div>
+          <div class="row-line"><span>SAMEDI</span><span>18h–22h30</span></div>
+          <div class="row-line"><span>DIMANCHE</span><span>18h–22h</span></div>
+        </div>
+        <div style="margin-top: 12px; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.08em;">Horaires indicatifs — confirmer par téléphone</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-name">Bellamìa</div>
+        <div style="margin-top: 8px; font-size: 13px; opacity: 0.7; line-height: 1.6;">
+          Pizzeria de quartier. Pâte à longue fermentation, produits frais, portions généreuses.
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Nous contacter</h4>
+        <div class="body">
+          2 Rue du Dr Charcot, 14530 Luc-sur-Mer<br>
+          ☎ 06 72 69 72 81<br>
+          ✉ contact@bellamia.fr
+        </div>
+      </div>
+      <div class="footer-col links">
+        <h4>Le site</h4>
+        <div class="body">
+          <a href="index.html">Accueil</a><br>
+          <a href="carte.html">La carte</a><br>
+          <a href="histoire.html">Notre histoire</a><br>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-col links">
+        <h4>Nous suivre</h4>
+        <div class="body">Instagram<br>Facebook<br>Google ★ 4,8</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Bellamìa · Tous droits réservés</span>
+      <span>Mentions légales · Politique de confidentialité</span>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
